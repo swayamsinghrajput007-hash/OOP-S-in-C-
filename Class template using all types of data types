@@ -1,0 +1,27 @@
+#include<iostream>
+using namespace std;
+template<class t>
+class a
+{
+    private:
+    float num1,num2;
+    public:
+    a(t a,t b)
+    {
+        num1=a;
+        num2=b;
+    }
+    void disp()
+    {
+        cout<<"\nAddition: "<<num1+num2;
+    }
+};
+int main()
+{
+    a <char>obj('a','b');
+    a <int>obj1(10,20);
+    a <float>obj2(10.2,20.3);
+    obj.disp();
+    obj1.disp();
+    obj2.disp();
+}
