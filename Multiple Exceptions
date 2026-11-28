@@ -1,0 +1,50 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+    int roll;
+    float marks;
+    char grade;
+    cout<<"\nEnter roll number: ";
+    cin>>roll;
+    cout<<"\nEnter marks obtained: ";
+    cin>>marks;
+    cout<<"\nEnter grade obtained: ";
+    cin>>grade;
+    try
+        {
+            if(roll>15)
+            {
+                throw roll;
+            }
+             cout<<"\nRoll: "<<roll;
+        }
+        catch(int r)
+        {
+             cout<<"\nError!! Roll under 15";
+        }
+        try
+        {
+            if(marks<0)
+            {
+                throw marks;
+            }
+             cout<<"\nMarks obtained: "<<marks;
+        }
+        catch(float m)
+            {
+                 cout<<"\nError!! Marks cant be negative";
+            }
+        try
+            {
+                if(grade>'f')
+                {
+                    throw grade;
+                }
+                cout<<"\nGrade obtained: "<<grade;
+            }
+           catch(char g)
+            {
+                cout<<"\nError!! Cant be greater than f";
+            }
+}
