@@ -1,0 +1,29 @@
+#include<iostream>
+#include<fstream>
+using namespace std;
+
+int main()
+{
+	char name[20];
+	int marks;
+	ofstream fout ;//fout is object of outputfile dtream
+	fout.open("SRM.txt");    //writing to a file
+	cout<<"Enter name:";
+	cin>>name;
+	cout<<"Enter marks:";
+	cin>>marks;
+	fout<<name;
+	fout<<"\n"<<marks;
+	fout.close();
+
+	ifstream fin;
+	fin.open("SRM.txt");     //reading from a file
+	fin>>name;
+	fin>>marks;
+	cout<<"\n";
+	cout<<name;
+	cout<<"\n"<<marks;
+
+	fin.close();
+
+}
