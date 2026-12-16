@@ -1,0 +1,48 @@
+#include<iostream>
+using namespace std;
+class a
+{
+    int x;
+    public:
+    a()
+    {
+        x=100;
+    }
+    void show()
+    {
+        cout<<"\nValue for x: "<<x;
+    }
+};
+class b
+{
+    int y;
+    public:
+    b()
+    {
+        y=200;
+    }
+    void show()
+    {
+        cout<<"\nValue for y: "<<y;
+    }
+};
+class c:public a,public b
+{
+    int z;
+    public:
+    c()
+    {
+        z=300;
+    }
+    void disp()
+    {
+        cout<<"\nValue for z: "<<z;
+    }
+};
+int main()
+{
+    c obj;
+    obj.disp();
+    obj.a::show();
+    obj.b::show();
+}
